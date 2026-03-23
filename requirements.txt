@@ -1,0 +1,7 @@
+edge-tts>=6.1.9
+customtkinter>=5.2.0
+pygame>=2.5.0
+pydub>=0.25.1
+appdirs>=1.4.4
+aiohttp>=3.9.0
+pyinstaller>=6.0.0
